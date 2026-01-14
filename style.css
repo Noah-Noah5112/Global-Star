@@ -1,0 +1,470 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+/* Global Image Styling - Makes images responsive */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Navigation */
+nav {
+    background: #a51c30; /* Harvard Crimson */
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+nav .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #ffcccb; /* Lighter crimson for hover state */
+}
+
+/* Hero Section with Background Image */
+.hero {
+    /* Using a placeholder university image with a dark overlay */
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://picsum.photos/id/1040/1200/400');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 100px 20px; /* Increased padding for dramatic effect */
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+/* Page Banners (for About/Contact pages) */
+.page-banner {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+.page-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Main Container */
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* Content with side image (used on Index page) */
+.content-split {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.content-split img {
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Grid for Services */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    border-color: #a51c30;
+}
+
+/* Service Card Images */
+.card-img {
+    height: 120px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+/* Forms */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+    margin: auto;
+}
+
+label {
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+input, textarea, button {
+    margin-bottom: 20px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    background: #a51c30;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #821626;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+    background: #222;
+    color: #aaa;
+    font-size: 0.9rem;
+}
+/* Updated Logo Styling */
+nav .logo {
+    display: flex;
+    align-items: center; /* Centers items vertically */
+    gap: 12px;           /* Space between logo image and text */
+    font-size: 1.6rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+nav .logo img {
+    height: 50px;        /* Adjust this to fit your nav bar height */
+    width: auto;         /* Maintains aspect ratio */
+    border-radius: 4px;  /* Optional: slightly rounds the logo corners */
+}
+/* Event Specific Styles */
+.event-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.event-card {
+    display: flex;
+    background: white;
+    border-left: 5px solid #a51c30; /* Crimson accent */
+    padding: 20px;
+    border-radius: 0 8px 8px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    align-items: center;
+    gap: 20px;
+}
+
+.event-date {
+    text-align: center;
+    background: #f8f8f8;
+    padding: 10px;
+    border-radius: 5px;
+    min-width: 80px;
+}
+
+.event-date .day {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #a51c30;
+}
+
+.event-date .month {
+    display: block;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    color: #666;
+}
+
+.event-info h3 {
+    margin-bottom: 5px;
+}
+
+.event-info p {
+    color: #777;
+    font-size: 0.9rem;
+}
+
+.btn-small {
+    margin-left: auto;
+    padding: 8px 15px;
+    background: #a51c30;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 0.8rem;
+}
+/* Advanced Footer Styling */
+footer {
+    background-color: #000;
+    color: #fff;
+    padding: 60px 20px 40px 20px;
+    margin-top: 50px;
+}
+
+.footer-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    text-align: center;
+    border-bottom: 1px solid #333;
+    padding-bottom: 40px;
+}
+
+.footer-column h4 {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+    color: #bbb;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.footer-column ul li a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* Bottom Footer Area (Logo, Copyright, Socials) */
+.footer-bottom {
+    max-width: 1100px;
+    margin: 40px auto 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-copyright {
+    color: #888;
+    font-size: 0.85rem;
+    flex: 1;
+}
+
+.footer-branding {
+    flex: 1;
+    text-align: center;
+}
+
+.footer-branding img {
+    height: 60px;
+    width: auto;
+    margin-bottom: 10px;
+}
+
+.footer-socials {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+}
+
+.social-icon {
+    width: 32px;
+    height: 32px;
+    background: #333;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+    font-size: 0.8rem;
+    transition: background 0.3s;
+}
+
+.social-icon:hover {
+    background: #a51c30; /* Crimson hover */
+}
+
+/* Responsive adjustment */
+@media (max-width: 768px) {
+    .footer-content { grid-template-columns: 1fr; }
+    .footer-bottom { flex-direction: column; text-align: center; }
+    .footer-socials { justify-content: center; }
+}
+/* Admission Page Styles */
+.admission-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.pathway-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.pathway-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    border-top: 5px solid #a51c30;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.requirements-list {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.requirements-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    align-items: center;
+}
+
+.requirements-list li::before {
+    content: "✓";
+    color: #a51c30;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.timeline {
+    position: relative;
+    max-width: 800px;
+    margin: 40px auto;
+    padding-left: 40px;
+    border-left: 2px solid #ddd;
+}
+
+.timeline-item {
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.timeline-item::after {
+    content: "";
+    position: absolute;
+    left: -49px;
+    top: 5px;
+    width: 16px;
+    height: 16px;
+    background: #a51c30;
+    border-radius: 50%;
+}
+
+.apply-banner {
+    background: #fdf2f2;
+    padding: 40px;
+    border-radius: 8px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+@media (max-width: 768px) {
+    .pathway-grid { grid-template-columns: 1fr; }
+}
+/* External Link Button */
+.cta-button {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #a51c30; /* Crimson */
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: background 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #222;
+    color: #fff;
+}
+
+.info-box {
+    background-color: #f9f9f9;
+    border-left: 5px solid #a51c30;
+    padding: 20px;
+    margin: 20px 0;
+}
